@@ -1,0 +1,31 @@
+
+body {
+    max-width: 1800px;
+    margin: 0px auto;
+
+    header{
+        background: gray;
+        padding: 20px;
+    }
+
+    footer{
+        background: gray;
+        padding: 20px;
+    }
+
+    .container{
+        margin: 10px 50px;
+    }
+
+    h3{
+        display: inline-block;
+    }
+    form{
+        display: inline-block;
+        margin-left: 30px;
+    }
+    h1 {
+        text-align: center;
+
+    }
+}
